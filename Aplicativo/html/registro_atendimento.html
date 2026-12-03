@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registrar atendimento</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body>
+  <div class="phone">
+    <div class="side-button left"></div>
+    <div class="side-button right"></div>
+    <div class="screen">
+      <div class="status-bar">
+        <span>9:41</span>
+        <div class="notch"></div>
+        <span>● ● ▰</span>
+      </div>
+      <main class="page-container">
+        <a class="back-link" href="aguardando_registro.html">← Voltar</a>
+        <header class="page-header">
+          <h1>Registrar atendimento</h1>
+          <p class="subtitle">Documente o que aconteceu durante o atendimento.</p>
+        </header>
+        <div class="card" id="resumo">
+          <strong>Bruno Martins</strong>
+          <p>Programação • 06/06/2026 às 10:00 • Presencial</p>
+        </div>
+        <form class="form" action="classificar_situacao.html">
+          <div class="input-group">
+            <label for="conteudo">Conteúdo / assunto tratado</label>
+            <textarea id="conteudo" name="conteudo" placeholder="Descreva os assuntos abordados"></textarea>
+          </div>
+          <div class="input-group">
+            <label for="atividades">Atividades realizadas</label>
+            <textarea id="atividades" name="atividades" placeholder="Descreva as atividades realizadas"></textarea>
+          </div>
+          <div class="input-group">
+            <label for="observacoes">Observações</label>
+            <textarea id="observacoes" name="observacoes" placeholder="Observações sobre o atendimento"></textarea>
+          </div>
+          <h2>Participação dos estudantes</h2>
+          <div class="form" id="participacao">
+            <div class="card presence-card">
+              <div class="card-top">
+                <strong>Bruno Martins</strong>
+                <div class="radio-row">
+                  <label><input type="radio" name="presenca-bruno-martins" value="presente" checked /> Presente</label>
+                  <label><input type="radio" name="presenca-bruno-martins" value="ausente" /> Ausente</label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button type="submit">Continuar para classificação</button>
+        </form>
+      </main>
+      <nav class="bottom-nav">
+        <a href="inicio_professor.html"><span>⌂</span>Início</a>
+        <a class="active" href="consulta_atendimentos.html"><span>▣</span>Agenda</a>
+        <a href="acompanhamento.html"><span>◷</span>Acompanhar</a>
+        <a href="consulta_usuarios.html"><span>♙</span>Usuários</a>
+      </nav>
+    </div>
+  </div>
+</body>
+
+</html>

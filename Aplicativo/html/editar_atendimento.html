@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editar atendimento</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body>
+  <div class="phone">
+    <div class="side-button left"></div>
+    <div class="side-button right"></div>
+    <div class="screen">
+      <div class="status-bar">
+        <span>9:41</span>
+        <div class="notch"></div>
+        <span>● ● ▰</span>
+      </div>
+      <main class="page-container">
+        <a class="back-link" href="consulta_atendimentos.html">← Voltar para atendimentos</a>
+        <header class="page-header">
+          <h1>Editar atendimento</h1>
+          <p class="subtitle">Altere as informações do agendamento selecionado.</p>
+        </header>
+        <form class="form" id="form-agendamento" action="consulta_atendimentos.html">
+          <div class="input-group">
+            <label for="participantes">Participantes</label>
+            <select id="participantes" name="participantes" required>
+              <option value="">Selecione o aluno ou grupo</option>
+              <option value="Ana Beatriz Silva" selected>Ana Beatriz Silva</option>
+              <option value="Bruno Martins">Bruno Martins</option>
+              <option value="Carlos Eduardo">Carlos Eduardo</option>
+              <option value="Grupo - Projeto TCC">Grupo - Projeto TCC</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label for="data">Data</label>
+            <input id="data" name="data" type="date" placeholder="" value="2026-06-10" required />
+          </div>
+          <div class="input-group">
+            <label for="hora">Horário</label>
+            <input id="hora" name="hora" type="time" placeholder="" value="14:00" required />
+          </div>
+          <div class="input-group">
+            <label for="duracao">Duração prevista</label>
+            <select id="duracao" name="duracao">
+              <option value="30">30 minutos</option>
+              <option value="60" selected>1 hora</option>
+              <option value="90">1 hora e 30 minutos</option>
+              <option value="120">2 horas</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label for="disciplina">Disciplina</label>
+            <select id="disciplina" name="disciplina" required>
+              <option value="">Selecione a disciplina</option>
+              <option value="Matemática" selected>Matemática</option>
+              <option value="Programação">Programação</option>
+              <option value="Projeto de TCC">Projeto de TCC</option>
+              <option value="Interface Humano-Computador">Interface Humano-Computador</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label for="tipo">Tipo de atendimento</label>
+            <select id="tipo" name="tipo" required>
+              <option value="">Selecione o tipo</option>
+              <option value="Esclarecimento de dúvidas" selected>Esclarecimento de dúvidas</option>
+              <option value="Orientação de TCC">Orientação de TCC</option>
+              <option value="Acompanhamento de projetos">Acompanhamento de projetos</option>
+              <option value="Atividades práticas">Atividades práticas</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <span class="field-label">Modalidade</span>
+            <div class="radio-row">
+              <label><input type="radio" name="modalidade" value="Presencial" checked /> Presencial</label>
+              <label><input type="radio" name="modalidade" value="Remoto" /> Remoto</label>
+            </div>
+          </div>
+          <div class="input-group">
+            <label for="local">Local ou link</label>
+            <input id="local" name="local" type="text" placeholder="Sala, bloco ou link da reunião" value="Sala 203" />
+          </div>
+          <div class="input-group">
+            <label for="descricao">Descrição / objetivo</label>
+            <textarea id="descricao" name="descricao"
+              placeholder="Descreva o objetivo do atendimento">Dúvidas sobre funções e derivadas.</textarea>
+          </div>
+          <div class="input-group">
+            <label for="obs">Observações iniciais</label>
+            <textarea id="obs" name="obs" placeholder="Observações opcionais"></textarea>
+          </div>
+          <button type="submit">Salvar alterações</button>
+        </form>
+      </main>
+      <nav class="bottom-nav">
+        <a href="inicio_professor.html"><span>⌂</span>Início</a>
+        <a class="active" href="consulta_atendimentos.html"><span>▣</span>Agenda</a>
+        <a href="acompanhamento.html"><span>◷</span>Acompanhar</a>
+        <a href="consulta_usuarios.html"><span>♙</span>Usuários</a>
+      </nav>
+    </div>
+  </div>
+</body>
+
+</html>

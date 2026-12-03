@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastrar usuário</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body>
+  <div class="phone">
+    <div class="side-button left"></div>
+    <div class="side-button right"></div>
+    <div class="screen">
+      <div class="status-bar">
+        <span>9:41</span>
+        <div class="notch"></div>
+        <span>● ● ▰</span>
+      </div>
+      <main class="page-container">
+        <a class="back-link" href="consulta_usuarios.html">← Voltar</a>
+        <header class="page-header">
+          <h1>Cadastrar usuário</h1>
+          <p class="subtitle">Preencha os dados para cadastrar um aluno ou professor.</p>
+        </header>
+        <form class="form" action="consulta_usuarios.html">
+          <div class="input-group">
+            <span class="field-label">Perfil de usuário</span>
+            <div class="radio-row">
+              <label><input type="radio" name="perfil" value="aluno" checked /> Aluno</label>
+              <label><input type="radio" name="perfil" value="professor" /> Professor</label>
+            </div>
+          </div>
+          <div class="input-group">
+            <label for="nome">Nome completo</label>
+            <input id="nome" name="nome" type="text" placeholder="Digite o nome completo" required
+              autocomplete="name" />
+          </div>
+          <div class="input-group">
+            <label for="matricula">Matrícula / identificação</label>
+            <input id="matricula" name="matricula" type="text" placeholder="Digite a matrícula" required />
+          </div>
+          <div class="input-group">
+            <label for="email">E-mail institucional</label>
+            <input id="email" name="email" type="email" placeholder="exemplo@instituicao.edu.br" required />
+          </div>
+          <div class="input-group">
+            <label for="telefone">Telefone</label>
+            <input id="telefone" name="telefone" type="tel" placeholder="(00) 00000-0000" />
+          </div>
+          <div class="input-group">
+            <label for="curso">Curso</label>
+            <select id="curso" name="curso" required>
+              <option value="">Selecione o curso</option>
+              <option value="Ciência da Computação">Ciência da Computação</option>
+              <option value="Sistemas de Informação">Sistemas de Informação</option>
+              <option value="Análise e Desenvolvimento de Sistemas">Análise e Desenvolvimento de Sistemas</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label for="senha">Senha</label>
+            <input id="senha" name="senha" type="password" placeholder="Crie uma senha" required
+              autocomplete="new-password" />
+          </div>
+          <button type="submit">Cadastrar usuário</button>
+        </form>
+      </main>
+    </div>
+  </div>
+</body>
+
+</html>

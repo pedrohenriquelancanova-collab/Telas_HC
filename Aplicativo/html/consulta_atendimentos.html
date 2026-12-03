@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meus atendimentos</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body>
+  <div class="phone">
+    <div class="side-button left"></div>
+    <div class="side-button right"></div>
+    <div class="screen">
+      <div class="status-bar">
+        <span>9:41</span>
+        <div class="notch"></div>
+        <span>● ● ▰</span>
+      </div>
+      <main class="page-container">
+        <header class="page-header">
+          <h1>Meus atendimentos</h1>
+          <p class="subtitle">Consulte, edite ou cancele seus agendamentos.</p>
+        </header>
+        <div class="search-row">
+          <input type="search" placeholder="Buscar por aluno ou disciplina"
+            aria-label="Buscar por aluno ou disciplina" /><button type="button" aria-label="Buscar">⌕</button>
+        </div>
+        <div class="tabs">
+          <span class="tab active">Todos</span>
+          <span class="tab">Agendados</span>
+          <span class="tab">Pendentes</span>
+          <span class="tab">Realizados</span>
+          <span class="tab">Cancelados</span>
+        </div>
+        <div class="card">
+          <div class="card-top">
+            <strong>Ana Beatriz Silva</strong><span class="badge">Agendado</span>
+          </div>
+          <p>Matemática • 10/06/2026 às 14:00</p>
+          <p>Presencial • Sala 203</p>
+          <div class="button-row card-actions">
+            <a class="button small" href="editar_atendimento.html">Editar</a>
+            <a class="button small outline" href="cancelar_atendimento.html">Cancelar</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-top">
+            <strong>Grupo - Projeto TCC</strong><span class="badge">Agendado</span>
+          </div>
+          <p>Projeto de TCC • 11/06/2026 às 09:00</p>
+          <p>Remoto</p>
+          <div class="button-row card-actions">
+            <a class="button small" href="editar_atendimento.html">Editar</a>
+            <a class="button small outline" href="cancelar_atendimento.html">Cancelar</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-top">
+            <strong>Bruno Martins</strong><span class="badge yellow">Pendente</span>
+          </div>
+          <p>Programação • 06/06/2026 às 10:00</p>
+          <p>Presencial • Laboratório 1</p>
+          <a class="button small card-actions" href="registro_atendimento.html">Registrar resultado</a>
+        </div>
+        <div class="card">
+          <div class="card-top">
+            <strong>Grupo - Projeto TCC</strong><span class="badge yellow">Pendente</span>
+          </div>
+          <p>Projeto de TCC • 06/06/2026 às 14:00</p>
+          <p>Presencial • Sala 105</p>
+          <a class="button small card-actions" href="registro_atendimento.html">Registrar resultado</a>
+        </div>
+        <div class="card">
+          <div class="card-top">
+            <strong>Carlos Eduardo</strong><span class="badge yellow">Pendente</span>
+          </div>
+          <p>Interface Humano-Computador • 07/06/2026 às 15:00</p>
+          <p>Presencial • Laboratório 2</p>
+          <a class="button small card-actions" href="registro_atendimento.html">Registrar resultado</a>
+        </div>
+        <div class="card">
+          <div class="card-top">
+            <strong>Bruno Martins</strong><span class="badge green">Realizado</span>
+          </div>
+          <p>Programação • 03/06/2026 às 10:00</p>
+          <p>Presencial • Laboratório 1</p>
+          <p>Assunto: estruturas de repetição.</p>
+        </div>
+        <div class="card">
+          <div class="card-top">
+            <strong>Grupo - Projeto TCC</strong><span class="badge red">Cancelado</span>
+          </div>
+          <p>Projeto de TCC • 05/06/2026 às 09:00</p>
+          <p>Presencial • Sala 105</p>
+          <p>Motivo: indisponibilidade do professor.</p>
+        </div>
+        <a class="button" href="novo_agendamento.html">＋ Novo agendamento</a>
+      </main>
+      <nav class="bottom-nav">
+        <a href="inicio_professor.html"><span>⌂</span>Início</a>
+        <a class="active" href="consulta_atendimentos.html"><span>▣</span>Agenda</a>
+        <a href="acompanhamento.html"><span>◷</span>Acompanhar</a>
+        <a href="consulta_usuarios.html"><span>♙</span>Usuários</a>
+      </nav>
+    </div>
+  </div>
+</body>
+
+</html>
